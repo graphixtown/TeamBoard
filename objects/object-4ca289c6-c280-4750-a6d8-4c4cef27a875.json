@@ -1,0 +1,23 @@
+{
+  "align": "left",
+  "color": "#30302c",
+  "data": {
+    "text": "xyz"
+  },
+  "fontSize": 24,
+  "groupId": null,
+  "height": 60,
+  "hidden": false,
+  "id": "4ca289c6-c280-4750-a6d8-4c4cef27a875",
+  "ink": "#e8e6df",
+  "locked": false,
+  "opacity": 1,
+  "parentId": null,
+  "rotation": 0,
+  "strokeWidth": 2,
+  "type": "text",
+  "width": 280,
+  "x": 356,
+  "y": 183,
+  "z": 1
+}
